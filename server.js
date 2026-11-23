@@ -24,6 +24,7 @@ const allowedOrigins = [
   'https://vretz.gt.tc',
   'https://yertyz.gt.tc',
   'https://wrate.gt.tc',
+  'https://nerfy.free.nf',
    // add all your trusted frontends here
 ];
 
