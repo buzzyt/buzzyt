@@ -17,7 +17,7 @@ const allowedOrigins = [
   'https://blazew.kesug.com',
   'https://mavre.infy.click',
   'https://rewqafin.synergize.co',
-  'https://rayon.infy.click',
+  'https://bunty.2kool4u.net',
   'https://track-front.freedev.app',
   'https://tredty.gt.tc',
   'https://draq.gt.tc',
