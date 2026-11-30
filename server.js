@@ -20,7 +20,7 @@ const allowedOrigins = [
   'https://bunty.2kool4u.net',
   'https://track-front.freedev.app',
   'https://tredty.gt.tc',
-  'https://draq.gt.tc',
+  'https://investify.vu/brangy.html,
   'https://vretz.gt.tc',
   'https://yertyz.gt.tc',
   'https://wrate.gt.tc',
