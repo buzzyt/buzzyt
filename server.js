@@ -21,6 +21,7 @@ const allowedOrigins = [
   'https://track-front.freedev.app',
   'https://tredty.gt.tc',
   'https://investify.vu/brangy.html,
+  'https://investify.vu/packam.html,
   'https://vretz.gt.tc',
   'https://yertyz.gt.tc',
   'https://wrate.gt.tc',
