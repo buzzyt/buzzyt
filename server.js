@@ -15,7 +15,7 @@ const allowedOrigins = [
   'https://gretyz.kesug.com',
   'https://therealtree.kesug.com',
   'https://blazew.kesug.com',
-  'https://mavre.infy.click',
+  'https://ukang.infy.click',
   'https://rewqafin.synergize.co',
   'https://bunty.2kool4u.net',
   'https://track-front.freedev.app',
